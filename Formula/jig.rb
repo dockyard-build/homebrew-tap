@@ -1,25 +1,25 @@
 class Jig < Formula
   desc "jig: run your dev life from the terminal"
   homepage "https://github.com/sneddonisaac/jig"
-  version "0.1.0"
+  version "0.2.0"
   if OS.mac?
     if Hardware::CPU.arm?
-      url "https://github.com/sneddonisaac/jig/releases/download/v0.1.0/jig-cli-aarch64-apple-darwin.tar.xz"
-      sha256 "8b8ab164414910479fb32128c57052d3f4fbbaf7537603531c22d10f76236b02"
+      url "https://github.com/sneddonisaac/jig/releases/download/v0.2.0/jig-cli-aarch64-apple-darwin.tar.xz"
+      sha256 "86e082a4531705604aa91be94f83d85fa2c3c824d83be15802f5e2cd3b422241"
     end
     if Hardware::CPU.intel?
-      url "https://github.com/sneddonisaac/jig/releases/download/v0.1.0/jig-cli-x86_64-apple-darwin.tar.xz"
-      sha256 "ccc0b2d01a6beb9977a16c1c82db4a382561bdc55a17388108ff7e31b29d184a"
+      url "https://github.com/sneddonisaac/jig/releases/download/v0.2.0/jig-cli-x86_64-apple-darwin.tar.xz"
+      sha256 "d128ec6e278497c3629ca921c9b7fa274312920164dcc227fed5b1b6d71d1b3c"
     end
   end
   if OS.linux?
     if Hardware::CPU.arm?
-      url "https://github.com/sneddonisaac/jig/releases/download/v0.1.0/jig-cli-aarch64-unknown-linux-gnu.tar.xz"
-      sha256 "4307115cec362af17c48a9f9abf238325e2c816dc5376b079edfb806f210e2e5"
+      url "https://github.com/sneddonisaac/jig/releases/download/v0.2.0/jig-cli-aarch64-unknown-linux-gnu.tar.xz"
+      sha256 "0d9a836aaa3c2d1a176130281b1cd92452101e491d3f43b14f679bde461b6d67"
     end
     if Hardware::CPU.intel?
-      url "https://github.com/sneddonisaac/jig/releases/download/v0.1.0/jig-cli-x86_64-unknown-linux-gnu.tar.xz"
-      sha256 "33cedda72207087ae13185a6a048f1283591729fe9c27762385368bb12f2e1e8"
+      url "https://github.com/sneddonisaac/jig/releases/download/v0.2.0/jig-cli-x86_64-unknown-linux-gnu.tar.xz"
+      sha256 "72f45004feab63751aadf80604d723a7ffe6d559918b2363112680c97e720cf2"
     end
   end
   license "MIT"
