@@ -1,34 +1,50 @@
 class Jig < Formula
   desc "jig: run your dev life from the terminal"
   homepage "https://github.com/sneddonisaac/jig"
-  version "0.2.0"
+  version "0.3.0"
   if OS.mac?
     if Hardware::CPU.arm?
-      url "https://github.com/sneddonisaac/jig/releases/download/v0.2.0/jig-cli-aarch64-apple-darwin.tar.xz"
-      sha256 "86e082a4531705604aa91be94f83d85fa2c3c824d83be15802f5e2cd3b422241"
+      url "https://github.com/sneddonisaac/jig/releases/download/v0.3.0/jig-cli-aarch64-apple-darwin.tar.xz"
+      sha256 "e5e319855190a5be2ff8cf689140cf4de9a4a2ad3e0446b24f04ded46d174d2f"
     end
     if Hardware::CPU.intel?
-      url "https://github.com/sneddonisaac/jig/releases/download/v0.2.0/jig-cli-x86_64-apple-darwin.tar.xz"
-      sha256 "d128ec6e278497c3629ca921c9b7fa274312920164dcc227fed5b1b6d71d1b3c"
+      url "https://github.com/sneddonisaac/jig/releases/download/v0.3.0/jig-cli-x86_64-apple-darwin.tar.xz"
+      sha256 "d0808dc4650f600dc28027c25f2895059a0b971a2410564ce4001322bc8f91c0"
     end
   end
   if OS.linux?
     if Hardware::CPU.arm?
-      url "https://github.com/sneddonisaac/jig/releases/download/v0.2.0/jig-cli-aarch64-unknown-linux-gnu.tar.xz"
-      sha256 "0d9a836aaa3c2d1a176130281b1cd92452101e491d3f43b14f679bde461b6d67"
+      url "https://github.com/sneddonisaac/jig/releases/download/v0.3.0/jig-cli-aarch64-unknown-linux-gnu.tar.xz"
+      sha256 "4983c96a547fbd76eb68fc7f44f904b9f4bf646e5afb38b35acb7cbaaa6bdc59"
     end
     if Hardware::CPU.intel?
-      url "https://github.com/sneddonisaac/jig/releases/download/v0.2.0/jig-cli-x86_64-unknown-linux-gnu.tar.xz"
-      sha256 "72f45004feab63751aadf80604d723a7ffe6d559918b2363112680c97e720cf2"
+      url "https://github.com/sneddonisaac/jig/releases/download/v0.3.0/jig-cli-x86_64-unknown-linux-gnu.tar.xz"
+      sha256 "b82e9499a46e311a7b0ad6d5b5e91c76be89d6a6244692dc744ab0371efcc346"
     end
   end
   license "MIT"
 
   BINARY_ALIASES = {
-    "aarch64-apple-darwin":      {},
-    "aarch64-unknown-linux-gnu": {},
-    "x86_64-apple-darwin":       {},
-    "x86_64-unknown-linux-gnu":  {},
+    "aarch64-apple-darwin":      {
+      jig: [
+        "j",
+      ],
+    },
+    "aarch64-unknown-linux-gnu": {
+      jig: [
+        "j",
+      ],
+    },
+    "x86_64-apple-darwin":       {
+      jig: [
+        "j",
+      ],
+    },
+    "x86_64-unknown-linux-gnu":  {
+      jig: [
+        "j",
+      ],
+    },
   }.freeze
 
   def target_triple
