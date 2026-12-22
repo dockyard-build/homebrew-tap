@@ -1,51 +1,51 @@
 class Jig < Formula
   desc "jig: run your dev life from the terminal"
-  homepage "https://github.com/sneddonisaac/jig"
-  version "0.3.0"
+  homepage "https://github.com/dockyard-build/jig"
+  version "0.4.0"
   if OS.mac?
     if Hardware::CPU.arm?
-      url "https://github.com/sneddonisaac/jig/releases/download/v0.3.0/jig-cli-aarch64-apple-darwin.tar.xz"
-      sha256 "e5e319855190a5be2ff8cf689140cf4de9a4a2ad3e0446b24f04ded46d174d2f"
+      url "https://github.com/dockyard-build/jig/releases/download/v0.4.0/jig-cli-aarch64-apple-darwin.tar.xz"
+      sha256 "832a43517e14bdc2ed34e44831f92cb160aeeb46c2dade23316d2c4ce8534b5b"
     end
     if Hardware::CPU.intel?
-      url "https://github.com/sneddonisaac/jig/releases/download/v0.3.0/jig-cli-x86_64-apple-darwin.tar.xz"
-      sha256 "d0808dc4650f600dc28027c25f2895059a0b971a2410564ce4001322bc8f91c0"
+      url "https://github.com/dockyard-build/jig/releases/download/v0.4.0/jig-cli-x86_64-apple-darwin.tar.xz"
+      sha256 "ae201c641e0b6427ee2ceaa622eb0fb5806a7b06187ee5c9b1027dc77d49b6c1"
     end
   end
   if OS.linux?
     if Hardware::CPU.arm?
-      url "https://github.com/sneddonisaac/jig/releases/download/v0.3.0/jig-cli-aarch64-unknown-linux-gnu.tar.xz"
-      sha256 "4983c96a547fbd76eb68fc7f44f904b9f4bf646e5afb38b35acb7cbaaa6bdc59"
+      url "https://github.com/dockyard-build/jig/releases/download/v0.4.0/jig-cli-aarch64-unknown-linux-gnu.tar.xz"
+      sha256 "4e6c6b0b26bc9f4cb8b4aa6b0eb00478e2048fe1bb6641ec4e1661ba173d122c"
     end
     if Hardware::CPU.intel?
-      url "https://github.com/sneddonisaac/jig/releases/download/v0.3.0/jig-cli-x86_64-unknown-linux-gnu.tar.xz"
-      sha256 "b82e9499a46e311a7b0ad6d5b5e91c76be89d6a6244692dc744ab0371efcc346"
+      url "https://github.com/dockyard-build/jig/releases/download/v0.4.0/jig-cli-x86_64-unknown-linux-gnu.tar.xz"
+      sha256 "9d6033def56b585435fabaf9d2b1ca4f14b8f7a378dfbf1b4f13186c8ca66d47"
     end
   end
   license "MIT"
 
   BINARY_ALIASES = {
-    "aarch64-apple-darwin":      {
-      jig: [
-        "j",
-      ],
+    "aarch64-apple-darwin": {
+      "jig": [
+        "j"
+      ]
     },
     "aarch64-unknown-linux-gnu": {
-      jig: [
-        "j",
-      ],
+      "jig": [
+        "j"
+      ]
     },
-    "x86_64-apple-darwin":       {
-      jig: [
-        "j",
-      ],
+    "x86_64-apple-darwin": {
+      "jig": [
+        "j"
+      ]
     },
-    "x86_64-unknown-linux-gnu":  {
-      jig: [
-        "j",
-      ],
-    },
-  }.freeze
+    "x86_64-unknown-linux-gnu": {
+      "jig": [
+        "j"
+      ]
+    }
+  }
 
   def target_triple
     cpu = Hardware::CPU.arm? ? "aarch64" : "x86_64"
